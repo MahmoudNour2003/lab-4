@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample HTML Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Lab 4 - Task 4</h1>
+    </header>
+        <div class="target-area">
+        <p id="targetParagraph">
+            Here is a paragraph of text that has various alignment characteristics that can be changed
+            dynamically. Click the radio buttons below to view combinations of text style settings.
+        </p>
+    </div>
+
+    <div class="style-controls">
+        <table>
+            <thead>
+                <tr>
+                    <th>fontFamily</th>
+                    <th>textAlign</th>
+                    <th>lineHeight</th>
+                    <th>letterSpacing</th>
+                    <th>textIndent</th>
+                    <th>textTransform</th>
+                    <th>textDecoration</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="style-group">
+                        <div><input type="radio" name="fontFamily" value="Arial" checked onclick="applyStyle()"> arial</div>
+                        <div><input type="radio" name="fontFamily" value="Courier New" onclick="applyStyle()"> courier</div>
+                        <div><input type="radio" name="fontFamily" value="Georgia" onclick="applyStyle()"> georgia</div>
+                        <div><input type="radio" name="fontFamily" value="Impact" onclick="applyStyle()"> impact</div>
+                        <div><input type="radio" name="fontFamily" value="Times New Roman" onclick="applyStyle()"> times new roman</div>
+                        <div><input type="radio" name="fontFamily" value="Verdana" onclick="applyStyle()"> verdana</div>
+                    </td>
+                    
+                    <td class="style-group">
+                        <div><input type="radio" name="textAlign" value="left" checked onclick="applyStyle()"> left</div>
+                        <div><input type="radio" name="textAlign" value="center" onclick="applyStyle()"> center</div>
+                        <div><input type="radio" name="textAlign" value="right" onclick="applyStyle()"> right</div>
+                        <div><input type="radio" name="textAlign" value="justify" onclick="applyStyle()"> justify</div>
+                    </td>
+                    
+                    <td class="style-group">
+                        <div><input type="radio" name="lineHeight" value="normal" checked onclick="applyStyle()"> normal</div>
+                        <div><input type="radio" name="lineHeight" value="1.0" onclick="applyStyle()"> 1.0</div>
+                        <div><input type="radio" name="lineHeight" value="1.5" onclick="applyStyle()"> 1.5</div>
+                        <div><input type="radio" name="lineHeight" value="2.0" onclick="applyStyle()"> 2.0</div>
+                    </td>
+                    
+                    <td class="style-group">
+                        <div><input type="radio" name="letterSpacing" value="normal" checked onclick="applyStyle()"> normal</div>
+                        <div><input type="radio" name="letterSpacing" value="1px" onclick="applyStyle()"> 1px</div>
+                        <div><input type="radio" name="letterSpacing" value="2px" onclick="applyStyle()"> 2px</div>
+                        <div><input type="radio" name="letterSpacing" value="3px" onclick="applyStyle()"> 3px</div>
+                    </td>
+
+                    <td class="style-group">
+                        <div><input type="radio" name="textIndent" value="0px" checked onclick="applyStyle()"> 0px</div>
+                        <div><input type="radio" name="textIndent" value="5px" onclick="applyStyle()"> 5px</div>
+                        <div><input type="radio" name="textIndent" value="15px" onclick="applyStyle()"> 15px</div>
+                        <div><input type="radio" name="textIndent" value="25px" onclick="applyStyle()"> 25px</div>
+                    </td>
+
+                    <td class="style-group">
+                        <div><input type="radio" name="textTransform" value="none" checked onclick="applyStyle()"> none</div>
+                        <div><input type="radio" name="textTransform" value="capitalize" onclick="applyStyle()"> capitalize</div>
+                        <div><input type="radio" name="textTransform" value="uppercase" onclick="applyStyle()"> uppercase</div>
+                        <div><input type="radio" name="textTransform" value="lowercase" onclick="applyStyle()"> lowercase</div>
+                    </td>
+                    
+                    <td class="style-group">
+                        <div><input type="radio" name="textDecoration" value="none" checked onclick="applyStyle()"> none</div>
+                        <div><input type="radio" name="textDecoration" value="line-through" onclick="applyStyle()"> line-through</div>
+                        <div><input type="radio" name="textDecoration" value="overline" onclick="applyStyle()"> overline</div>
+                        <div><input type="radio" name="textDecoration" value="underline" onclick="applyStyle()"> underline</div>
+                    </td>
+
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+        <script src="task 4.js"></script>
+    <footer>
+        <a href="index.html">Back to Home</a>
+    </footer>
+
+</body>
+</html>
